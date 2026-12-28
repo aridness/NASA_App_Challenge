@@ -2,6 +2,8 @@
 
 An end-to-end data-normalization, physics-informed ranking, citation-audited synthesis, and interactive cockpit built for the NASA Space Apps Challenge. It consolidates experimental microgravity ($0g$) combustion records from the **NASA Physical Sciences Informatics (PSI)** repository (`psi.nasa.gov`) with $1g$ Earth reference baselines, ranks empirical analogs for spacecraft and partial-gravity ($1/6g$ Lunar, $3/8g$ Mars) atmospheres, and exports flat CSV boundary tables for downstream fire modeling.
 
+Designed as a deterministic, physics-informed alternative to black-box embedding RAG: retrieval and risk bounding happen in ranker.py over NASA PSI records, while the LLM is restricted to schema-constrained, citation-audited synthesis (with an offline fallback).
+
 > Developed by **Ariele Mairani** · GitHub: `[https://github.com/aridness](https://github.com/aridness)`
 > 
 > 
