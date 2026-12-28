@@ -11,7 +11,7 @@ An end-to-end data-normalization, physics-informed ranking, citation-audited syn
 
 ## Screenshots
 
-- ![Main Cockpit & Manifold](docs/screenshots/cockpit-manifold.png) — Empirical support manifold, preset selector, and KPI strip.
+![Main Cockpit & Manifold](cockpit-manifold.png) — Empirical support manifold, preset selector, and KPI strip.
 ---
 
 ## Architecture Overview
