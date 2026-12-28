@@ -6,6 +6,12 @@ An end-to-end data-normalization, physics-informed ranking, citation-audited syn
 > 
 > 
 
+
+**Live Demo:** https://aridness-nasaappchallenge.streamlit.app/ — Streamlit Community Cloud UI (`frontend/app.py`) with no live LLM API key configured; **Generate SI Brief** uses the deterministic offline mock fallback (`is_mock: true`). Free-tier hosting may sleep between visits.
+
+## Screenshots
+
+- ![Main Cockpit & Manifold](docs/screenshots/cockpit-manifold.png) — Empirical support manifold, preset selector, and KPI strip.
 ---
 
 ## Architecture Overview
